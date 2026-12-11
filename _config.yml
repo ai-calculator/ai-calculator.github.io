@@ -42,6 +42,7 @@ hero:
 contact:
   email: ai.calculate@gmail.com # Add your email for contant form
   description: If you are interested to talk, just shoot me a message
+  script_url: "https://script.google.com/macros/s/AKfycbwZOfGq5LZLdlNW_Sb6LRaMcVsA6d3z9vE-0VfKZqr0Px1sFmmeBehxJb2EEQqBPtY-/exec" # Paste your deployed Google Apps Script Web App URL here
 
 # NOTE
 # Atega comes with a built-in contact form, that you can use with Formspree service to handle up to 50 submissions per month for free. You could also easily switch to another contact form service if you want.

@@ -11,7 +11,9 @@ image: '/images/Contact-Us.webp'
     <p class="page-description">{{site.contact.description}}</p>
     {% endif %}
   </div>
-  <form class="form" action="https://formspree.io/f/mzzrkgey" method="POST">
+  <form class="form" id="contact-form" data-script-url="{{ site.contact.script_url }}" data-contact-email="{{ site.contact.email }}">
+    <input type="hidden" name="site" value="AI Calculator">
+    <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
     <div class="form__group">
       <label class="form__label screen-reader-text" for="form-name">Your Name</label>
       <input class="form__input" id="form-name" type="text" name="name" placeholder="Name..." required>
@@ -22,10 +24,12 @@ image: '/images/Contact-Us.webp'
     </div>
     <div class="form__group">
       <label class="form__label screen-reader-text" for="form-text">Your Message</label>
-      <textarea class="form__input" id="form-text" name="text" rows="10" placeholder="Message..." required></textarea>
+      <textarea class="form__input" id="form-text" name="message" rows="10" placeholder="Message..." required></textarea>
     </div>
     <div class="form__group">
-      <button class="button" type="submit">Send Message</button>
+      <button class="button" type="submit" id="contact-submit">Send Message</button>
     </div>
+    <div id="contact-status" role="status" aria-live="polite"></div>
   </form>
 </div>
+<script src="{{ site.baseurl }}/js/contact-form.js" defer></script>
